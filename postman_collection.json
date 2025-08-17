@@ -1,0 +1,22 @@
+{
+  "info": {
+    "name": "Nurdd Backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Analyze Website",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type","value": "application/json"}],
+        "body": {"mode": "raw","raw": "{\n  \"url\": \"https://example.com\"\n}"},
+        "url": {"raw": "{{baseUrl}}/api/websites/analyze","host":["{{baseUrl}}"],"path":["api","websites","analyze"]}
+      }
+    },
+    {
+      "name": "List Websites",
+      "request": {"method":"GET","url":{"raw":"{{baseUrl}}/api/websites","host":["{{baseUrl}}"],"path":["api","websites"]}}
+    }
+  ],
+  "variable": [{"key":"baseUrl","value":"http://localhost:3000"}]
+}
